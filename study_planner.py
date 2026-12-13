@@ -1,3 +1,4 @@
+
 print("================================")
 print("       AI STUDENT STUDY PLANNER")
 print("================================")
@@ -14,12 +15,19 @@ for i in range(number):
     subject = input("Enter subject name: ")
     subjects.append(subject)
 
-print("\n========== YOUR STUDY PLAN ==========")
+hours = float(input("\nHow many hours can you study daily? "))
 
-for i in range(len(subjects)):
-    print(f"{i + 1}. {subjects[i]} - 1 hour")
+if hours <= 0:
+    print("Please enter a valid study time.")
+else:
+    time_per_subject = hours / number
 
-print("\nTotal study time:", number, "hours")
+    print("\n========== YOUR STUDY PLAN ==========")
 
-print("\nYour study plan is ready,", name)
-print("Keep learning and stay consistent!")
+    for i in range(len(subjects)):
+        print(f"{subjects[i]}: {time_per_subject:.2f} hours")
+
+    print("\nTotal daily study time:", hours, "hours")
+    print("\nYour study plan is ready,", name)
+    print("Keep learning and stay consistent!")
+    
