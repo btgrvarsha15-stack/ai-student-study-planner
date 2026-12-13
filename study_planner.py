@@ -6,13 +6,20 @@ name = input("Enter your name: ")
 
 print("\nWelcome,", name)
 
-subject1 = input("Enter your first subject: ")
-subject2 = input("Enter your second subject: ")
-subject3 = input("Enter your third subject: ")
+subjects = []
 
-print("\n------ YOUR SUBJECTS ------")
-print("1.", subject1)
-print("2.", subject2)
-print("3.", subject3)
+number = int(input("\nHow many subjects do you have? "))
 
-print("\nYour study planner is ready!")
+for i in range(number):
+    subject = input("Enter subject name: ")
+    subjects.append(subject)
+
+print("\n========== YOUR STUDY PLAN ==========")
+
+for i in range(len(subjects)):
+    print(f"{i + 1}. {subjects[i]} - 1 hour")
+
+print("\nTotal study time:", number, "hours")
+
+print("\nYour study plan is ready,", name)
+print("Keep learning and stay consistent!")
